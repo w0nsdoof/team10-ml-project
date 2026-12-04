@@ -1,0 +1,8 @@
+# Versions match the environment that trained week3/artifacts/best_bike_pipeline.joblib
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.54.1
+pandas==3.1.1
+numpy==2.5.5
+matplotlib==3.11.2
+streamlit==1.68.0

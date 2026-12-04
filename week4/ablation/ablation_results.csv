@@ -1,0 +1,6 @@
+Experiment,Features into model,CV RMSE,Test RMSE,CV MAE,Test MAE,CV R²,Test R²,CV MAPE%,Test MAPE%,ΔCV RMSE,ΔTest RMSE,Paired t-test p (CV folds),Neg preds
+Full pipeline,55,41.28 ± 1.47,40.77,25.07,23.92,0.9483,0.9487,25.33,24.14,0.0,0.0,,0
+No feature selection,58,40.60 ± 1.83,40.49,24.63,23.89,0.95,0.9494,24.84,24.11,-0.68,-0.27,0.0236,0
+No engineered feature,55,43.12 ± 1.78,42.34,26.01,25.04,0.9436,0.9446,25.56,24.84,1.84,1.58,0.0014,0
+Default hyperparameters,55,45.54 ± 1.82,43.88,27.61,26.37,0.9371,0.9405,27.1,26.13,4.26,3.12,0.0003,0
+No log target,55,41.83 ± 1.80,40.48,26.41,25.11,0.9469,0.9494,45.27,42.35,0.55,-0.29,0.3144,94
